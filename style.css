@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Resume</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Thamarai Selvi</h1>
+      <p>Email: thamaraiselvi@example.com | Phone: +91 8667262407</p>
+      <button onclick="downloadResume()">Download Resume</button>
+    </header>
+
+    <section>
+      <h2>About Me</h2>
+      <p>I Complete my School Now I a studing College</p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <ul>
+        <li>BCA- Bachelor Computer Application , Thiruvalluvar University(2024-2026)</li>
+        <li>High School - Thiruvalluvar higer secondary School (2018 - 2024)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML, CSS</li>
+        <li>Python, SQL</li>
+        <li>Git, GitHub</li>
+      </ul>
+    </section>
+
+    </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
